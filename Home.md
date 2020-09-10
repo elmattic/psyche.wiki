@@ -9,3 +9,7 @@
 
 * https://godbolt.org/
 * https://software.intel.com/sites/landingpage/IntrinsicsGuide
+
+## Rust documentation
+
+* https://doc.rust-lang.org/rustc/codegen-options/
