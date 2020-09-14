@@ -13,3 +13,4 @@
 ## Rust documentation
 
 * https://doc.rust-lang.org/rustc/codegen-options/
+* https://doc.rust-lang.org/beta/rustc/command-line-arguments.html
